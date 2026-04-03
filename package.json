@@ -26,7 +26,7 @@
 		"select-prompt": "^0.3.1",
 		"text-prompt": "^0.1.1",
 		"tmp": "0.0.31",
-		"trim-newlines": "^1.0.0",
+		"trim-newlines": "^5.0.0",
 		"twilio": "^2.11.1",
 		"window-size": "^0.3.0",
 		"yargs": "^7.0.2"
